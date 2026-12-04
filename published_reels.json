@@ -4644,5 +4644,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-04T04:45:23.822211+00:00Z",
+    "page_id": "1316150674917146",
+    "page_name": "BrainFog Taps",
+    "video_file": "reel_brainfog_anti_gravity_launch_smiling_face_with_sunglasses_japanese_discount_button_20261204_044520.mp4",
+    "family_id": 13,
+    "family_name": "Buoyancy Bubble Risers",
+    "mode": "anti_gravity_launch",
+    "hero": "smiling_face_with_sunglasses",
+    "item": "japanese_discount_button",
+    "title": "BrainFog Wake-Up Test! Shock Your Reflexes \u26a1",
+    "pinned_comment": "\ud83d\udd25 ALERTNESS CHECK: Are your morning reflexes awake? Drop your pause screenshot below! \ud83d\udc47 #BrainFogTaps",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
