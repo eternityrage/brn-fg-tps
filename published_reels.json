@@ -6480,5 +6480,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-24T19:39:17.318699+00:00Z",
+    "page_id": "1316150674917146",
+    "page_name": "BrainFog Taps",
+    "video_file": "reel_brainfog_atom_electrons_folding_hand_fan_billed_cap_20261224_193913.mp4",
+    "family_id": 28,
+    "family_name": "Atomic Electron Shells",
+    "mode": "atom_electrons",
+    "hero": "folding_hand_fan",
+    "item": "billed_cap",
+    "title": "High-Voltage Reflex: Pause At 100% Power! \ud83d\udca5",
+    "pinned_comment": "\u26a1 MORNING WAKE-UP DRILL: Pause the reel at 100% alignment! Tag a friend who needs their morning coffee! \u2615\ud83d\udc47",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
