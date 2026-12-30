@@ -7038,5 +7038,23 @@
       "error": "Start Phase Failed: No response",
       "platform": "facebook"
     }
+  },
+  {
+    "timestamp": "2026-12-30T22:53:27.388206+00:00Z",
+    "page_id": "1316150674917146",
+    "page_name": "BrainFog Taps",
+    "video_file": "reel_brainfog_swing_vertical_pine_decoration_sloth_20261230_225322.mp4",
+    "family_id": 2,
+    "family_name": "Linear Hydraulic Pistons",
+    "mode": "swing_vertical",
+    "hero": "pine_decoration",
+    "item": "sloth",
+    "title": "Morning Brain Buster: Beat The Shockwave! \u26a1",
+    "pinned_comment": "\ud83d\udd25 ALERTNESS CHECK: Are your morning reflexes awake? Drop your pause screenshot below! \ud83d\udc47 #BrainFogTaps",
+    "facebook": {
+      "status": "failed",
+      "error": "Start Phase Failed: No response",
+      "platform": "facebook"
+    }
   }
 ]
